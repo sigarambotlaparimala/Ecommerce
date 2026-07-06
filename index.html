@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My E-Commerce Store</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🛒 My E-Commerce Store</h1>
+
+        <div class="header-right">
+            <input
+                type="text"
+                id="search"
+                placeholder="Search products..."
+            >
+
+            <button id="themeBtn">
+                🌙
+            </button>
+
+            <div class="cart-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Products -->
+    <main>
+
+        <section class="products" id="product-list">
+
+            <!-- Product 1 -->
+            <div class="card">
+
+                <img src="https://picsum.photos/250/180?1">
+
+                <h3>Laptop</h3>
+
+                <p class="price">₹55,000</p>
+
+                <p>Powerful laptop for developers.</p>
+
+                <button onclick="addToCart(1)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+            <!-- Product 2 -->
+            <div class="card">
+
+                <img src="https://picsum.photos/250/180?2">
+
+                <h3>Headphones</h3>
+
+                <p class="price">₹2,500</p>
+
+                <p>Noise cancelling headphones.</p>
+
+                <button onclick="addToCart(2)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+            <!-- Product 3 -->
+            <div class="card">
+
+                <img src="https://picsum.photos/250/180?3">
+
+                <h3>Smart Watch</h3>
+
+                <p class="price">₹4,000</p>
+
+                <p>Fitness tracking smartwatch.</p>
+
+                <button onclick="addToCart(3)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+            <!-- Product 4 -->
+            <div class="card">
+
+                <img src="https://picsum.photos/250/180?4">
+
+                <h3>Shoes</h3>
+
+                <p class="price">₹1,800</p>
+
+                <p>Comfortable running shoes.</p>
+
+                <button onclick="addToCart(4)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+            <!-- Product 5 -->
+            <div class="card">
+
+                <img src="https://picsum.photos/250/180?5">
+
+                <h3>Phone</h3>
+
+                <p class="price">₹25,000</p>
+
+                <p>Latest Android smartphone.</p>
+
+                <button onclick="addToCart(5)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+            <!-- Product 6 -->
+            <div class="card">
+
+                <img src="https://picsum.photos/250/180?6">
+
+                <h3>Keyboard</h3>
+
+                <p class="price">₹1,500</p>
+
+                <p>Mechanical RGB keyboard.</p>
+
+                <button onclick="addToCart(6)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Cart Section -->
+
+        <aside class="cart">
+
+            <h2>Your Cart</h2>
+
+            <div id="cart-items">
+
+                <p>Cart is Empty</p>
+
+            </div>
+
+            <hr>
+
+            <h3>Total Items :
+                <span id="total-items">0</span>
+            </h3>
+
+            <h3>Total Price :
+                ₹<span id="total-price">0</span>
+            </h3>
+
+        </aside>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
